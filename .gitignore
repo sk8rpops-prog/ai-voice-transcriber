@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ai-tools-env/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+~/ai-tools-env/
+
+# Temp audio files
+temp_*.wav
+*.wav
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-*
+
+# Model files (too large for Git)
+*.onnx
+*.onnx.json
+*.bin
+
+# Git practice directory (learning exercises)
+git-practice/
+
+# Logs
+*.log
